@@ -5,24 +5,31 @@ updates:
     schedule:
       interval: "weekly"
     groups:
-      minor-and-patch:
+      minor-patch-updates:
         patterns:
           - "*"
         update-types:
           - "minor"
           - "patch"
-    reviewers:
-      - dmingn
   - package-ecosystem: "uv"
     directory: "/"
     schedule:
       interval: "weekly"
     groups:
-      minor-and-patch:
+      minor-patch-updates:
         patterns:
           - "*"
         update-types:
           - "minor"
           - "patch"
-    reviewers:
-      - dmingn
+  - package-ecosystem: "docker"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      minor-patch-updates:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
